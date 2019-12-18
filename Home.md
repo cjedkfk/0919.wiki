@@ -42,4 +42,7 @@
 `2019-12-12`조회수 기능 추가
 
 ### 시연영상
-
+<video width="320" height="200" controls preload> 
+    <source src="와인.mp4"></source> 
+    <source src="와인.webm"></source> 
+</video>
