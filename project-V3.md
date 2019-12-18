@@ -1,0 +1,42 @@
+# 개발환경 구성
+
+***
+### 서버 : tomcat > [https://tomcat.apache.org/download-80.cgi](https://tomcat.apache.org/download-80.cgi)
+
+### 프로그램 언어 : java,jsp >[https://www.oracle.com/technetwork/java/javase/downloads/index.html](https://www.oracle.com/technetwork/java/javase/downloads/index.html)
+
+### 데이터베이스 : mysql >[https://www.mysql.com/downloads/](https://www.mysql.com/downloads/)
+
+***
+# 목차
+
+***
+1. 메인화면 벤치마킹
+1. 게시판리스트
+1. 기능개발
+
+***
+# 벤치마킹개요
+***
+### 기본게시판을 익히기위해서 기본 기능에 충실한 사이트를 찾아보았습니다. 
+
+###그 결과 목적이 분명한 와인커뮤니티사이트를 벤치마킹하여 만들게되었습니다.
+
+`2019-11-13` ###진행률 80%
+
+### 개발 범위
+* 로그인, 비로그인 상태 구분
+* 로그인한 사용자만 게시판 사용 가능
+* 댓글 입력 개발
+* 조회수 표시하는부분 개발
+
+### 개발 내용
+`2019-11-13`로그인 비로그인 상태 비교
+
+`2019-11-13`로그인 된 사용자의 아이디가 작성자에 입력되도록 수정
+
+`2019-11-13`테이블 정보 자동으로 호출되도록 수정
+
+`2019-11-13`그룹 추가
+### AAR
+![image](https://user-images.githubusercontent.com/49258411/68782049-0f434680-067c-11ea-9d6b-c9820aa411a0.png)
